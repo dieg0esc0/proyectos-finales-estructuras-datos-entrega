@@ -11,6 +11,10 @@ Repositorio para los seis proyectos finales desarrollados en Python.
 5. [Árboles — Sistema de archivos](proyectos/05-arboles-sistema-archivos/README.md)
 6. [Grafos — Ruta mágica](proyectos/06-grafos-ruta-magica/README.md)
 
+## Material de exposición
+
+- [Presentación de los proyectos 1 al 6 (PDF)](material-de-exposicion/Proyectos%201%20al%206.pdf)
+
 ## Estado
 
 Los seis proyectos están completos. Cada carpeta contiene el código, su README y la documentación del proyecto.
