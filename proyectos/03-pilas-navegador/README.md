@@ -26,6 +26,7 @@ Este proyecto simula el funcionamiento básico de un navegador web. Usa dos pila
 | [`main.py`](main.py) | Abre el programa. |
 | [`pruebas.py`](pruebas.py) | 39 pruebas automáticas. |
 | [`Documentacion_Navegador_Web.docx`](Documentacion_Navegador_Web.docx) | Documentación del código. |
+| [`Diagrama_UML_Navegador_Web.png`](Diagrama_UML_Navegador_Web.png) | Diagrama UML de clases hecho a partir del código (también está en la documentación). |
 | [`Auditoria_Avance_Proyecto_3_Navegador_Web.pdf`](Auditoria_Avance_Proyecto_3_Navegador_Web.pdf) | Auditoría de avance del proyecto. |
 
 ## Cómo ejecutarlo

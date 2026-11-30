@@ -19,6 +19,7 @@ Este proyecto simula una cola de impresión compartida por cinco computadoras (P
 | --- | --- |
 | [`cola_impresion.py`](cola_impresion.py) | Clases `Trabajo`, `Cola` (cola circular con arreglo), `ColaImpresion` y la interfaz gráfica con Tkinter. |
 | [`Documentacion_Cola_Impresion.docx`](Documentacion_Cola_Impresion.docx) | Documentación del código. |
+| [`Diagrama_UML_Cola_Impresion.png`](Diagrama_UML_Cola_Impresion.png) | Diagrama UML de clases hecho a partir del código (también está en la documentación). |
 
 ## Cómo ejecutarlo
 
